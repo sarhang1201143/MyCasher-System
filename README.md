@@ -1,6 +1,14 @@
 # Kashier POS · کاشێر
 
-**[داگرتنی وەشانی HTML](https://raw.githubusercontent.com/sarhang1201143/my-portfolio1/main/Cashier.html)** — فایلەکە هەڵبگرە و بە Chrome بیکەرەوە.
+A Sorani Kurdish point-of-sale app for small shops. Add items to a sale, print receipts, track stock and review profit in a right-to-left interface.
+
+**React · TypeScript · Node.js · SQLite** &nbsp; / &nbsp; [Watch the register demo](media/register.mp4)
+
+![Sorani checkout with an itemized basket and a running total](media/register.png)
+
+## دەستپێکردن
+
+**[داگرتنی وەشانی HTML](https://raw.githubusercontent.com/sarhang1201143/MyCasher-System/main/Cashier.html)** — فایلەکە هەڵبگرە و بە Chrome بیکەرەوە.
 
 بۆ فرۆشگا و چەند کاشێر، ZIP لە GitHub دابگرە و لەگەڵ Node.js 24 فایلی Start.bat یان `node local.mjs` بەکاربهێنە. سەرەتا لەسەر سێرڤەر خۆت هەژماری مەنەجەر دروست بکە.
 
